@@ -1,0 +1,1 @@
+mostly had trouble with syntax because alot of functions and attributes used in the assignment weren't present in that ww3 resources website, also i made mistakes while running the git commands
